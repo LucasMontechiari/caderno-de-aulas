@@ -6,13 +6,13 @@ Um bloco de notas para Windows feito para quem estuda: anote suas aulas de **cur
 
 ## ⬇️ Download
 
-**[Baixar Caderno de Aulas para Windows (.exe)](../../releases/latest/download/CadernoDeAulas.exe)**
+**[Baixar Caderno de Aulas para Windows (.exe)](https://github.com/LucasMontechiari/caderno-de-aulas/releases/latest/download/CadernoDeAulas.exe)**
 
 Não precisa instalar nada, nem ter Python. É só baixar e abrir com dois cliques. O app funciona offline.
 
 > **Aviso do Windows:** como o app não tem assinatura digital paga, na primeira vez o Windows pode mostrar *"O Windows protegeu o computador"*. Clique em **Mais informações → Executar assim mesmo**.
 
-Todas as versões estão na página de [Releases](../../releases).
+Todas as versões estão na página de [Releases](https://github.com/LucasMontechiari/caderno-de-aulas/releases).
 
 ## ✨ Funcionalidades
 
